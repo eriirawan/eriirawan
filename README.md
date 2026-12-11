@@ -33,6 +33,6 @@ Currently focused on writing clean, modular, and secure backend services while d
 
 ### 📫 Connect with Me
 
-- **GitHub:** [@username](https://github.com/username)
-- **LinkedIn:** [linkedin.com/in/username](https://linkedin.com/in/username)
-- **Email:** your.email@example.com
+- **GitHub:** [@username](https://github.com/eriirawan)
+- **LinkedIn:** [linkedin.com/in/username](https://linkedin.com/in/eriirawan)
+- **Email:** eriirawan.dev@gmail.com
